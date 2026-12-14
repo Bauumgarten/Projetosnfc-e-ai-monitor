@@ -17,13 +17,17 @@ __pycache__/
 
 # Bancos de dados locais
 *.db
+*.db-journal
+*.db-wal
+*.db-shm
 *.sqlite
 *.sqlite3
 
-# Arquivos de sistema e temporários
+# Arquivos de sistema, pacotes e temporários
 .DS_Store
 Thumbs.db
 *.tmp
 *.temp
 *.bak
 *.log
+*.zip

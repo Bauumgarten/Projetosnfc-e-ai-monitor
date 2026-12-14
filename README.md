@@ -30,6 +30,23 @@ nfce-monitor/
 
 ---
 
+## Como o Feedback Financeiro e Nutricional Funciona
+
+O aplicativo avalia cada compra sob **duas dimensões complementares**, exibidas em formato **gráfico (Plotly)** e **textual (diagnóstico objetivo e sem viés)**:
+
+### 1. Dimensão Financeira
+- **Distribuição por Categoria:** total gasto (`R$`) e participação percentual em 8 categorias (`Hortifrúti`, `Proteínas`, `Mercearia Básica`, `Laticínios`, `Bebidas`, `Ultraprocessados/Snacks`, `Limpeza/Higiene` e `Outros`), exibidos em gráfico de barras horizontais.
+- **Índice de Essencialidade Financeira (%):** percentual do gasto destinado a itens essenciais versus itens não essenciais/supérfluos.
+- **Monitoramento Histórico:** persistência em SQLite local (`data/compras.db`, criado automaticamente vazio na inicialização) com ticket médio, gasto acumulado e variação da compra atual em relação ao histórico.
+
+### 2. Dimensão Nutricional (Classificação NOVA)
+- **Perfil Nutricional dos Alimentos:** classifica cada alimento segundo a classificação NOVA do Guia Alimentar para a População Brasileira em *In natura / Minimamente processado*, *Processado* e *Ultraprocessado* (isolando itens *Não alimentícios* como limpeza/higiene para não distorcer a proporção alimentar).
+- **Índice de Saudabilidade Nutricional (0–100%):** indicador determinístico calculado em `src/metrics.py` sobre o total de alimentos (`100%` para *In natura*, peso `0,5` para *Processado* e `0%` para *Ultraprocessado*).
+- **Sinais de Açúcar Adicionado e Sódio Elevado:** sinalização conservadora (`sinal_acucar_sodio`) aplicada somente quando o tipo do produto torna o atributo evidente na descrição (ex.: refrigerantes, biscoitos recheados, salgadinhos, embutidos), sem inventar informações nutricionais.
+- **Visualização e Tom Neutro:** gráfico de rosca (*donut*) do equilíbrio NOVA, gráfico temporal comparando essencialidade e ultraprocessados ao longo das compras, e sugestões práticas opcionais redigidas sem julgamentos morais.
+
+---
+
 ## Como Instalar e Rodar
 
 ### 1. Criar e ativar o ambiente virtual
