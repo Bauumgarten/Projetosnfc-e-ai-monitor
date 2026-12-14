@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<nfeProc xmlns="http://www.portalfiscal.inf.br/nfe" versao="4.00">
+  <NFe xmlns="http://www.portalfiscal.inf.br/nfe">
+    <infNFe Id="NFe35261198765432000155650020000321041000321048" versao="4.00">
+      <ide>
+        <cUF>35</cUF>
+        <natOp>VENDA A CONSUMIDOR</natOp>
+        <mod>65</mod>
+        <serie>2</serie>
+        <nNF>32104</nNF>
+        <dhEmi>2026-11-04T10:15:32-03:00</dhEmi>
+      </ide>
+      <emit>
+        <CNPJ>98765432000155</CNPJ>
+        <xNome>HORTIFRUTI VERDE VIDA LTDA</xNome>
+        <xFant>Hortifruti Verde Vida</xFant>
+        <enderEmit>
+          <xLgr>RUA DA CONSOLACAO</xLgr>
+          <nro>450</nro>
+          <xBairro>CONSOLACAO</xBairro>
+          <xMun>SAO PAULO</xMun>
+          <UF>SP</UF>
+        </enderEmit>
+      </emit>
+      <det nItem="1">
+        <prod>
+          <cProd>101</cProd>
+          <xProd>BANANA PRATA KG</xProd>
+          <uCom>KG</uCom>
+          <qCom>1.4500</qCom>
+          <vUnCom>7.9900</vUnCom>
+          <vProd>11.59</vProd>
+        </prod>
+      </det>
+      <det nItem="2">
+        <prod>
+          <cProd>102</cProd>
+          <xProd>TOMATE ITALIANO KG</xProd>
+          <uCom>KG</uCom>
+          <qCom>1.2000</qCom>
+          <vUnCom>9.5000</vUnCom>
+          <vProd>11.40</vProd>
+        </prod>
+      </det>
+      <det nItem="3">
+        <prod>
+          <cProd>103</cProd>
+          <xProd>ALFACE CRESPA UN</xProd>
+          <uCom>UN</uCom>
+          <qCom>2.0000</qCom>
+          <vUnCom>4.5000</vUnCom>
+          <vProd>9.00</vProd>
+        </prod>
+      </det>
+      <det nItem="4">
+        <prod>
+          <cProd>104</cProd>
+          <xProd>PEITO DE FRANGO SASSAMI KG</xProd>
+          <uCom>KG</uCom>
+          <qCom>1.1000</qCom>
+          <vUnCom>22.9000</vUnCom>
+          <vProd>25.19</vProd>
+        </prod>
+      </det>
+      <det nItem="5">
+        <prod>
+          <cProd>105</cProd>
+          <xProd>OVOS BRANCOS GRANDE C/20 UN</xProd>
+          <uCom>UN</uCom>
+          <qCom>1.0000</qCom>
+          <vUnCom>18.9000</vUnCom>
+          <vProd>18.90</vProd>
+        </prod>
+      </det>
+      <det nItem="6">
+        <prod>
+          <cProd>106</cProd>
+          <xProd>PAO FRANCES KG</xProd>
+          <uCom>KG</uCom>
+          <qCom>0.4200</qCom>
+          <vUnCom>16.9000</vUnCom>
+          <vProd>7.10</vProd>
+        </prod>
+      </det>
+      <total>
+        <ICMSTot>
+          <vProd>83.18</vProd>
+          <vDesc>0.00</vDesc>
+          <vNF>83.18</vNF>
+        </ICMSTot>
+      </total>
+      <pag>
+        <detPag>
+          <tPag>17</tPag>
+          <vPag>83.18</vPag>
+        </detPag>
+      </pag>
+    </infNFe>
+  </NFe>
+</nfeProc>

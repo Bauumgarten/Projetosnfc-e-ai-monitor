@@ -1,0 +1,180 @@
+[
+  {
+    "chave_acesso": "43261191234567000189650010000145211000145218",
+    "estabelecimento": "SUPERMERCADO CENTRAL SUL LTDA",
+    "cnpj": "91.234.567/0001-89",
+    "data_emissao": "2026-11-18 17:42:10",
+    "uf": "RS",
+    "valor_total": 137.50,
+    "fonte": "exemplo",
+    "url_origem": "https://www.sefaz.rs.gov.br/NFCE/NFCE-COM.aspx?p=43261191234567000189650010000145211000145218|2|1|1|EXEMPLO01",
+    "itens": [
+      {
+        "descricao": "BANANA PRATA KG",
+        "quantidade": 1.45,
+        "unidade": "KG",
+        "valor_unitario": 6.80,
+        "valor_total": 9.86
+      },
+      {
+        "descricao": "ARROZ BRANCO T1 5KG",
+        "quantidade": 1.0,
+        "unidade": "UN",
+        "valor_unitario": 27.90,
+        "valor_total": 27.90
+      },
+      {
+        "descricao": "FEIJAO PRETO TP1 1KG",
+        "quantidade": 2.0,
+        "unidade": "UN",
+        "valor_unitario": 8.45,
+        "valor_total": 16.90
+      },
+      {
+        "descricao": "PEITO FRANGO RESF KG",
+        "quantidade": 1.2,
+        "unidade": "KG",
+        "valor_unitario": 19.90,
+        "valor_total": 23.88
+      },
+      {
+        "descricao": "LEITE UHT INTEGRAL 1L",
+        "quantidade": 4.0,
+        "unidade": "UN",
+        "valor_unitario": 5.29,
+        "valor_total": 21.16
+      },
+      {
+        "descricao": "BISC RECH CHOC 140G",
+        "quantidade": 2.0,
+        "unidade": "UN",
+        "valor_unitario": 3.99,
+        "valor_total": 7.98
+      },
+      {
+        "descricao": "REFRIG COLA 2L",
+        "quantidade": 1.0,
+        "unidade": "UN",
+        "valor_unitario": 9.49,
+        "valor_total": 9.49
+      },
+      {
+        "descricao": "DET LIQ NEUTRO 500ML",
+        "quantidade": 2.0,
+        "unidade": "UN",
+        "valor_unitario": 2.75,
+        "valor_total": 5.50
+      },
+      {
+        "descricao": "TOMATE ITALIANO KG",
+        "quantidade": 0.85,
+        "unidade": "KG",
+        "valor_unitario": 9.80,
+        "valor_total": 8.33
+      },
+      {
+        "descricao": "SALGAD MILHO QJ 90G",
+        "quantidade": 1.0,
+        "unidade": "UN",
+        "valor_unitario": 6.50,
+        "valor_total": 6.50
+      }
+    ]
+  },
+  {
+    "chave_acesso": "43261288765432000112650030000891021000891024",
+    "estabelecimento": "ATACAREJO PAMPA EXPRESS S.A.",
+    "cnpj": "88.765.432/0001-12",
+    "data_emissao": "2026-12-03 19:15:32",
+    "uf": "RS",
+    "valor_total": 170.00,
+    "fonte": "exemplo",
+    "url_origem": "https://www.sefaz.rs.gov.br/NFCE/NFCE-COM.aspx?p=43261288765432000112650030000891021000891024|2|1|1|EXEMPLO02",
+    "itens": [
+      {
+        "descricao": "OVOS BRANCOS GDE C/12",
+        "quantidade": 2.0,
+        "unidade": "UN",
+        "valor_unitario": 11.90,
+        "valor_total": 23.80
+      },
+      {
+        "descricao": "PATINHO BOV RESF KG",
+        "quantidade": 0.9,
+        "unidade": "KG",
+        "valor_unitario": 39.90,
+        "valor_total": 35.91
+      },
+      {
+        "descricao": "MACARRAO ESPAG 500G",
+        "quantidade": 2.0,
+        "unidade": "UN",
+        "valor_unitario": 4.60,
+        "valor_total": 9.20
+      },
+      {
+        "descricao": "EXTRATO TOMATE 340G",
+        "quantidade": 1.0,
+        "unidade": "UN",
+        "valor_unitario": 5.40,
+        "valor_total": 5.40
+      },
+      {
+        "descricao": "IOGURTE NAT DESN 170G",
+        "quantidade": 3.0,
+        "unidade": "UN",
+        "valor_unitario": 3.80,
+        "valor_total": 11.40
+      },
+      {
+        "descricao": "QUEIJO MUSS FAT 200G",
+        "quantidade": 1.0,
+        "unidade": "UN",
+        "valor_unitario": 12.90,
+        "valor_total": 12.90
+      },
+      {
+        "descricao": "PAPEL HIG FD 12UN",
+        "quantidade": 1.0,
+        "unidade": "UN",
+        "valor_unitario": 19.90,
+        "valor_total": 19.90
+      },
+      {
+        "descricao": "CAFE TORR MOIDO 500G",
+        "quantidade": 1.0,
+        "unidade": "UN",
+        "valor_unitario": 21.50,
+        "valor_total": 21.50
+      },
+      {
+        "descricao": "BATATA INGLESA LAV KG",
+        "quantidade": 1.5,
+        "unidade": "KG",
+        "valor_unitario": 5.60,
+        "valor_total": 8.40
+      },
+      {
+        "descricao": "ALFACE AMERICANA UN",
+        "quantidade": 2.0,
+        "unidade": "UN",
+        "valor_unitario": 4.25,
+        "valor_total": 8.50
+      },
+      {
+        "descricao": "REFRIG GUARANA 2L",
+        "quantidade": 1.0,
+        "unidade": "UN",
+        "valor_unitario": 8.99,
+        "valor_total": 8.99
+      },
+      {
+        "descricao": "ITEM PROMO CX 01",
+        "quantidade": 1.0,
+        "unidade": "UN",
+        "valor_unitario": 4.10,
+        "valor_total": 4.10
+      }
+    ]
+  }
+]

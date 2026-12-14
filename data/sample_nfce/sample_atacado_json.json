@@ -1,0 +1,52 @@
+{
+  "access_key": "35261211223344000188650030000894121000894127",
+  "merchant_name": "ATACADAO CENTRAL S/A",
+  "merchant_cnpj": "11.223.344/0001-88",
+  "merchant_address": "AV MARGINAL TIETE, 3200 - SAO PAULO - SP",
+  "issued_at": "2026-12-02T16:20:00-03:00",
+  "payment_method": "PIX",
+  "discount_total": 12.00,
+  "paid_total": 184.42,
+  "items": [
+    {
+      "code": "7896006700018",
+      "description": "ARROZ TIPO 1 CAMIL 5KG",
+      "quantity": 2,
+      "unit": "UN",
+      "unit_price": 27.90,
+      "total_price": 55.80
+    },
+    {
+      "code": "7898215151784",
+      "description": "LEITE INTEGRAL PIRACANJUBA 1L",
+      "quantity": 12,
+      "unit": "UN",
+      "unit_price": 4.89,
+      "total_price": 58.68
+    },
+    {
+      "code": "7896089011353",
+      "description": "CAFE TORRADO MOIDO PILAO 500G",
+      "quantity": 2,
+      "unit": "UN",
+      "unit_price": 23.40,
+      "total_price": 46.80
+    },
+    {
+      "code": "7891150036819",
+      "description": "SABAO EM PO OMO LAVAGEM PERFEITA 1.6KG",
+      "quantity": 1,
+      "unit": "UN",
+      "unit_price": 22.90,
+      "total_price": 22.90
+    },
+    {
+      "code": "7891000100103",
+      "description": "CHOCOLATE AO LEITE BARRA 90G",
+      "quantity": 2,
+      "unit": "UN",
+      "unit_price": 6.12,
+      "total_price": 12.24
+    }
+  ]
+}
